@@ -4,7 +4,7 @@
 * [1. Description générale de l'application](https://github.com/Quentin1814/S5.01/wiki/1.-Description-g%C3%A9n%C3%A9rale-de-l'application)
 * [2. Association Déching](https://github.com/Quentin1814/S5.01/wiki/2.-Association-D%C3%A9ching)
 * [3. Manuel d'installation](https://github.com/Quentin1814/S5.01/wiki/3.-Manuel-d'installation)
-* Documentation Utilisateur
+* [4. Documentation Utilisateur](https://github.com/Quentin1814/S5.01/wiki/4.-Documentation-Utilisateur)
 * Documentation Technique
 * A Propos
   * Les étudiants
