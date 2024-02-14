@@ -9,4 +9,4 @@
 * [6. A Propos](https://github.com/Quentin1814/S5.01/wiki/6.-A-Propos)
   * [Les Etudiants](https://github.com/Quentin1814/S5.01/wiki/6.-A-Propos#les-etudiants)
   * [Le tuteur de projet](https://github.com/Quentin1814/S5.01/wiki/6.-A-Propos#le-tuteur-de-projet)
-  * Les commanditaires de l'association
+  * [Les commanditaires de l'association](https://github.com/Quentin1814/S5.01/wiki/6.-A-Propos#les-commanditaires-de-lassociation)
