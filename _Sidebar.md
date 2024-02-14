@@ -7,6 +7,6 @@
 * [4. Documentation Utilisateur](https://github.com/Quentin1814/S5.01/wiki/4.-Documentation-Utilisateur)
 * [5. Documentation Technique](https://github.com/Quentin1814/S5.01/wiki/5.-Documentation-Technique)
 * [6. A Propos](https://github.com/Quentin1814/S5.01/wiki/6.-A-Propos)
-  * Les étudiants
+  * [Les Etudiants](https://github.com/Quentin1814/S5.01/wiki/6.-A-Propos#les-etudiants)
   * Le tuteur de projet
   * Les commanditaires de l'association
