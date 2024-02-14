@@ -9,5 +9,4 @@
         <li><a href="#patch-note">Patch Note</a></li>
     </ol>
 </body>
-</html>
 
