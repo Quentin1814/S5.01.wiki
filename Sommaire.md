@@ -1,5 +1,4 @@
 <body>
-    <h1>Sommaire</h1>
     <ol>
         <li><a href="#description-generale">Description générale de l'application</a></li>
         <li><a href="#association-deching">Association Déching</a></li>
