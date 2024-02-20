@@ -8,6 +8,6 @@
 * [5. Documentation Technique](https://github.com/Quentin1814/S5.01/wiki/5.-Documentation-Technique)
 * [6. A Propos](https://github.com/Quentin1814/S5.01/wiki/6.-A-Propos)
   * [Etudiants](https://github.com/Quentin1814/S5.01/wiki/6.-A-Propos#les-etudiants)
-  * [Commanditaires de l'association](https://github.com/Quentin1814/S5.01/wiki/6.-A-Propos#les-commanditaires-de-lassociation)
+  * [Commanditaires de l'association]()
   * [Environnement pédagogique](https://github.com/Quentin1814/S5.01/wiki/6.-A-Propos#environnement-p%C3%A9dagogique)
 
